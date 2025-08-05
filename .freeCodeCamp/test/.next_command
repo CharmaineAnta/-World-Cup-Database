@@ -43,3 +43,6 @@ psql --username=freecodecamp --dbname=worldcup
 ./queries.sh
 chmod +x queries.sh
 ./queries.sh
+git init
+git remote add origin https://github.com/CharmaineAnta/World-Cup.git
+git add .
