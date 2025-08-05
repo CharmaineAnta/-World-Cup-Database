@@ -46,3 +46,12 @@ chmod +x queries.sh
 git init
 git remote add origin https://github.com/CharmaineAnta/World-Cup.git
 git add .
+git commit -m "Final"
+git push --set-upstream origin main
+git branch
+git push --set-upstream origin master
+__vsc_prompt_cmd_original
+git branch -M main
+git push --set-upstream origin main
+git pull --rebase origin main
+git add .
